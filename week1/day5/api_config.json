@@ -1,0 +1,8 @@
+{
+    "base_url": "http://httpbin.org",
+    "endpoint": "/get",
+    "params": {
+        "user": "test001",
+        "action": "query"
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "code": 200,
+  "msg": "请求成功",
+  "data": {
+    "userId": 10086,
+    "userName": "test001"
+  }
+}
